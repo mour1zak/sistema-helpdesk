@@ -1,0 +1,11 @@
+{
+  "name": "sistema-helpdesk",
+  "version": "1.0.0",
+  "description": "Sistema de Help Desk com prioridade automática",
+  "scripts": {
+    "start": "json-server --watch backend/db.json --port 3000"
+  },
+  "devDependencies": {
+    "json-server": "^0.17.4"
+  }
+}

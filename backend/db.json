@@ -1,0 +1,21 @@
+{
+  "chamados": [],
+  "tecnicos": [
+    {
+      "id": "t1a2b3",
+      "nome": "Fernanda Lima",
+      "email": "fernanda.lima@empresa.com",
+      "especialidade": "Redes",
+      "ativo": true
+    },
+    {
+      "id": "t4c5d6",
+      "nome": "Rafael Costa",
+      "email": "rafael.costa@empresa.com",
+      "especialidade": "Suporte a Sistemas",
+      "ativo": true
+    }
+  ],
+  "interacoes": [],
+  "$schema": "./node_modules/json-server/schema.json"
+}
